@@ -18,17 +18,17 @@ public class QuizAOOP {
      */
     public static void main(String[] args) {
         try {
-            // 1. Read text from keyboard
+            // read text from keyboard
             Scanner in = new Scanner(System.in);
             System.out.print("Enter text: ");
             String text = in.nextLine();
 
-            // 2. Write text to file
+            // write text to file
             FileWriter writer = new FileWriter("data.txt");
             writer.write(text);
             writer.close();
 
-            // 3. Read text back from file
+            // read text back from file
             Scanner reader = new Scanner(new File("data.txt"));
             while (reader.hasNextLine()) {
                 System.out.println(reader.nextLine());
